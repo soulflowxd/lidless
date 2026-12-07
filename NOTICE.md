@@ -6,4 +6,4 @@ Starting with v0.4.0, original lidless application code and artwork in this repo
 
 Releases through v0.3.0 were published under the MIT License. Their existing MIT grants remain in effect; see [the archived license](LICENSES/lidless-through-v0.3.0-MIT.txt). The original project that inspired this Windows app, [Blueturboguy07/Lidless](https://github.com/Blueturboguy07/Lidless), is MIT licensed, and its copyright and license terms are independent of this project's new contributions.
 
-LibreHardwareMonitorLib 0.9.6 is a separate dependency under MPL-2.0. See [third-party notices](THIRD_PARTY_NOTICES.md).
+Third-party Rust crates linked into the app keep their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md).

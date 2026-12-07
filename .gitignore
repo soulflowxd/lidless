@@ -2,3 +2,10 @@
 **/obj/
 dist/
 .vs/
+/target/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx

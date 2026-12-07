@@ -1,0 +1,30 @@
+// Resource ids used by the app: 1 = application icon, 2 = tray icon.
+1 ICON "lidless.ico"
+2 ICON "tray.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 0,6,0,0
+PRODUCTVERSION 0,6,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "soulflowxd"
+      VALUE "FileDescription", "lidless"
+      VALUE "FileVersion", "0.6.0"
+      VALUE "InternalName", "lidless"
+      VALUE "LegalCopyright", "Copyright 2026 soulflowxd. PolyForm Noncommercial 1.0.0."
+      VALUE "OriginalFilename", "lidless.exe"
+      VALUE "ProductName", "lidless"
+      VALUE "ProductVersion", "0.6.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
